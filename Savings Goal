@@ -1,0 +1,11 @@
+# Get the total amount needed for the goal (float data type).
+goal_amount = float(input("Enter your total savings goal amount ($): "))
+
+# Get the number of weeks you have to save (integer data type).
+weeks = int(input("Enter the number of weeks you have to save: "))
+
+# Calculate the weekly savings needed using the division operator.
+weekly_savings = goal_amount / weeks
+
+# Print the final result to plan your budget.
+print(f"\nTo reach your goal, you need to save: ${weekly_savings:.2f} per week.")
